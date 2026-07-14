@@ -1,9 +1,10 @@
-# 👋 Welcome to Lynavo
-
-  <p align="center">
+<div align="center">
+  <h1>👋 Welcome to Lynavo</h1>
+  <p>
     <img src="https://img.shields.io/badge/Focus-FOSS%20%26%20Freedom-blueviolet?style=for-the-badge&logo=github" alt="FOSS and Freedom">
     <img src="https://img.shields.io/badge/Contributions-Welcome-green?style=for-the-badge&logo=opensourceinitiative" alt="Contributions Welcome">
   </p>
+</div>
 
   ---
 
