@@ -54,7 +54,8 @@
   No Lynavo-hosted cloud storage, relay, account, cable, or NAS is required for
   the core foreground LAN workflow.
 
-  → [Explore Lynavo Drive](https://github.com/Lynavo/lynavo-drive)
+  → [Lynavo Drive website and downloads](https://drive.lynavo.io/) ·
+  [Source code](https://github.com/Lynavo/lynavo-drive)
 
   > This organization is growing. New projects will be added as they become
   > ready for the community.
@@ -84,5 +85,6 @@
   ## 🔗 Explore Lynavo
 
   - [Repositories](https://github.com/orgs/Lynavo/repositories)
-  - [Lynavo Drive](https://github.com/Lynavo/lynavo-drive)
+  - [Lynavo Drive website](https://drive.lynavo.io/)
+  - [Lynavo Drive source code](https://github.com/Lynavo/lynavo-drive)
   - [Open Issues](https://github.com/search?q=org%3ALynavo+is%3Aissue+is%3Aopen&type=issues)
